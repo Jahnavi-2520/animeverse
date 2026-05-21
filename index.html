@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>AnimeVerse</title>
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <div class="logo">AnimeVerse</div>
+
+    <div class="nav-right">
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search Anime...">
+      </div>
+
+      <div class="watchlist-count">
+        Watchlist: <span id="count">0</span>
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>
+        Discover Your
+        <span>Favorite Anime</span>
+      </h1>
+
+      <p>
+        Explore trending anime, save your watchlist,
+        watch trailers, and enjoy a premium anime experience.
+      </p>
+
+      <button onclick="scrollToAnime()">
+        Explore Now
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- FILTER -->
+
+  <section class="filter-section">
+
+    <h2>Trending Anime</h2>
+
+    <select id="genreFilter">
+
+      <option value="All">All Genres</option>
+      <option value="Action">Action</option>
+      <option value="Fantasy">Fantasy</option>
+      <option value="Adventure">Adventure</option>
+      <option value="Dark Fantasy">Dark Fantasy</option>
+      <option value="Romance">Romance</option>
+      <option value="Sci-Fi">Sci-Fi</option>
+      <option value="Mystery">Mystery</option>
+      <option value="Comedy">Comedy</option>
+      <option value="Horror">Horror</option>
+      <option value="Thriller">Thriller</option>
+      <option value="Historical">Historical</option>
+
+    </select>
+
+  </section>
+
+  <!-- ANIME CARDS -->
+
+  <section class="anime-container" id="animeContainer"></section>
+
+  <!-- TRAILER MODAL -->
+
+  <div class="modal" id="modal">
+
+    <div class="modal-content">
+
+      <span class="close-btn" onclick="closeTrailer()">
+        &times;
+      </span>
+
+      <iframe id="trailerFrame"
+        src=""
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 AnimeVerse | Made with ❤️
+  </footer>
+
+  <!-- JS FILE -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+/* NAVBAR */
+
+nav {
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #121212;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ff7a00;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-box input {
+  width: 260px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1e1e1e;
+  color: white;
+}
+
+.watchlist-count {
+  background: #ff7a00;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* HERO */
+
+.hero {
+  height: 75vh;
+  background:
+    linear-gradient(to right,
+      rgba(0, 0, 0, 0.9),
+      rgba(0, 0, 0, 0.4)),
+    url("https://images.unsplash.com/photo-1541562232579-512a21360020?q=80&w=1600&auto=format&fit=crop");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  padding: 60px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.hero span {
+  color: #ff7a00;
+}
+
+.hero p {
+  line-height: 1.8;
+  color: #d0d0d0;
+  margin-bottom: 25px;
+}
+
+.hero button {
+  padding: 14px 30px;
+  border: none;
+  background: #ff7a00;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #ff9500;
+  transform: scale(1.05);
+}
+
+/* FILTER */
+
+.filter-section {
+  padding: 40px 60px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter-section h2 {
+  font-size: 35px;
+}
+
+select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #1e1e1e;
+  color: white;
+  outline: none;
+}
+
+/* ANIME GRID */
+
+.anime-container {
+  padding: 30px 60px 80px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #1b1b1b;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 0 25px rgba(255, 122, 0, 0.4);
+}
+
+.card img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card-content h3 {
+  margin-bottom: 10px;
+}
+
+.genre {
+  display: inline-block;
+  background: rgba(255, 122, 0, 0.2);
+  color: #ffb366;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.watch-btn {
+  background: #ff7a00;
+  color: white;
+}
+
+.watch-btn:hover {
+  background: #ff9500;
+}
+
+.trailer-btn {
+  background: #292929;
+  color: white;
+}
+
+.trailer-btn:hover {
+  background: #444;
+}
+
+/* MODAL */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 800px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  font-size: 35px;
+  cursor: pointer;
+}
+
+iframe {
+  width: 100%;
+  height: 450px;
+  border-radius: 15px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #121212;
+  color: #999;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px) {
+
+  nav,
+  .filter-section,
+  .anime-container,
+  .hero {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero {
+    height: auto;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .nav-right {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+}
